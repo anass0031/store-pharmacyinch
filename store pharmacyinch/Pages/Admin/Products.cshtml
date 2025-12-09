@@ -1,0 +1,145 @@
+﻿@page
+@model store_pharmacyinch.Pages.Admin.ProductsModel
+@{
+    ViewData["Title"] = "Gestion des produits";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Gestion des produits</h2>
+
+    <!-- Ajouter un produit -->
+    <div class="card mb-5 shadow-sm">
+        <div class="card-header bg-dark text-white">Ajouter un produit</div>
+        <div class="card-body">
+            <form method="post" asp-page-handler="Create" class="row g-3">
+                <div class="col-md-4">
+                    <input type="text" name="Name" placeholder="Nom" class="form-control" required />
+                </div>
+
+                <div class="col-md-4">
+                    <input type="text" name="Description" placeholder="Description" class="form-control" />
+                </div>
+
+                <div class="col-md-2">
+                    <input type="number" step="0.01" name="Price" placeholder="Prix" class="form-control" required />
+                </div>
+
+                <div class="col-md-2">
+                    <input type="number" name="StockQuantity" placeholder="Quantité" class="form-control" min="0" required />
+                </div>
+
+                <div class="col-md-4">
+                    <input type="text" name="ImagePath" placeholder="URL image" class="form-control" />
+                </div>
+
+                <div class="col-md-4">
+                    <select name="CategoryId" class="form-select" required>
+                        <option value="">-- Choisir une catégorie --</option>
+                        @foreach (var c in Model.Categories)
+                        {
+                            <option value="@c.Id">@c.Name</option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <button type="submit" class="btn btn-primary w-100">Ajouter</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Liste des produits -->
+    <div class="card shadow-sm">
+        <div class="card-header bg-dark text-white">Liste des produits</div>
+
+        <div class="card-body table-responsive">
+            <table class="table table-bordered table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>ID</th>
+                        <th>Nom</th>
+                        <th>Description</th>
+                        <th>Prix</th>
+                        <th>Quantité</th>
+                        <th>Image</th>
+                        <th>Catégorie</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @foreach (var p in Model.Products)
+                    {
+                        <tr>
+                            <form method="post" asp-page-handler="Update">
+                                <input type="hidden" name="Id" value="@p.Id" />
+
+                            <td class="text-center fw-bold">@p.Id</td>
+
+                            <td>
+                                <input type="text" name="Name" value="@p.Name"
+                                       class="form-control form-control-sm" required />
+                            </td>
+
+                            <td>
+                                <textarea name="Description" class="form-control form-control-sm" rows="1">@p.Description</textarea>
+                            </td>
+
+                            <td>
+                                <input type="number" step="0.01" name="Price" value="@p.Price"
+                                       class="form-control form-control-sm" style="width: 90px;" required />
+                            </td>
+
+                            <td>
+                                <input type="number" name="StockQuantity" value="@p.StockQuantity" min="0"
+                                       class="form-control form-control-sm" style="width: 80px;" required />
+                            </td>
+
+                            <td>
+                                @if (!string.IsNullOrEmpty(p.ImagePath))
+                                {
+                                    <img src="@p.ImagePath" width="60" class="img-thumbnail" />
+                                }
+                                <input type="text" name="ImagePath" value="@p.ImagePath"
+                                       class="form-control form-control-sm mt-1" placeholder="URL image" />
+                            </td>
+
+                            <td>
+                                <select name="CategoryId" class="form-select form-select-sm" required>
+                                    @foreach (var c in Model.Categories)
+                                    {
+                                        <option value="@c.Id" selected="@(c.Id == p.CategoryId)">
+                                            @c.Name
+                                        </option>
+                                    }
+                                </select>
+                            </td>
+
+                            <td class="text-center">
+                                <div class="d-flex gap-2 justify-content-center">
+
+                                    <button type="submit" class="btn btn-warning btn-sm">
+                                        Modifier
+                                    </button>
+
+                                </div>
+                            </td>
+                            </form>
+
+                            <!-- Formulaire séparé pour DELETE -->
+                            <td class="text-center">
+                                <form method="post" asp-page-handler="Delete"
+                                      onsubmit="return confirm('Supprimer définitivement ce produit ?');">
+                                    <input type="hidden" name="Id" value="@p.Id" />
+                                    <button type="submit" class="btn btn-danger btn-sm">Supprimer</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,555 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\images\\untitled-1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\wwwroot\\images\\untitled-1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\images\\pngtree-pharmacy-counter-over-pharmacy-drugstore-background-picture-image_15470449.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\wwwroot\\images\\pngtree-pharmacy-counter-over-pharmacy-drugstore-background-picture-image_15470449.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\admin\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\admin\\categories.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\admin\\categories.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\admin\\orders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\admin\\orders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\products\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\products\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\cart\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\cart\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\admin\\products.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\admin\\products.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|c:\\users\\anass\\desktop\\store pharmacyinch\\store pharmacyinch\\pages\\admin\\users.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A58FEB90-D5E8-68BF-8CD5-9AC42B814CD8}|store pharmacyinch\\store pharmacyinch.csproj|solutionrelative:store pharmacyinch\\pages\\admin\\users.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Program.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Program.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Program.cs",
+              "RelativeToolTip": "store pharmacyinch\\Program.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T22:35:59.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Index.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T00:10:42.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "store pharmacyinch\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "store pharmacyinch\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-06T22:28:06.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Categories.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Categories.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Admin\\Categories.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Categories.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Admin\\Categories.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T23:58:55.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Untitled-1.png - PNG [800x350, 24 bits, PNG]",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\images\\Untitled-1.png",
+              "RelativeDocumentMoniker": "store pharmacyinch\\wwwroot\\images\\Untitled-1.png",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\images\\Untitled-1.png - PNG [800x350, 24 bits, PNG]",
+              "RelativeToolTip": "store pharmacyinch\\wwwroot\\images\\Untitled-1.png - PNG [800x350, 24 bits, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-08T11:04:43.908Z",
+              "EditorCaption": " - PNG [800x350, 24 bits, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Cart\\Index.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAFQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T23:31:39.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Admin\\Products.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Products.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Admin\\Products.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwIIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T23:54:01.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T01:29:35.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T00:10:40.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Categories.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Categories.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Admin\\Categories.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Categories.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Admin\\Categories.cshtml.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwDcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:59:01.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Products\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Products\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:13:59.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "pngtree-pharmacy-counter-over-pharmacy-drugstore-background-picture-image_15470449.jpg - Bitmap [1200x673, 8 bits, JPG]",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\images\\pngtree-pharmacy-counter-over-pharmacy-drugstore-background-picture-image_15470449.jpg",
+              "RelativeDocumentMoniker": "store pharmacyinch\\wwwroot\\images\\pngtree-pharmacy-counter-over-pharmacy-drugstore-background-picture-image_15470449.jpg",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\wwwroot\\images\\pngtree-pharmacy-counter-over-pharmacy-drugstore-background-picture-image_15470449.jpg - Bitmap [1200x673, 8 bits, JPG]",
+              "RelativeToolTip": "store pharmacyinch\\wwwroot\\images\\pngtree-pharmacy-counter-over-pharmacy-drugstore-background-picture-image_15470449.jpg - Bitmap [1200x673, 8 bits, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-08T11:04:35.758Z",
+              "EditorCaption": " - Bitmap [1200x673, 8 bits, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\appsettings.json",
+              "RelativeDocumentMoniker": "store pharmacyinch\\appsettings.json",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\appsettings.json",
+              "RelativeToolTip": "store pharmacyinch\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T22:42:38.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA2wC4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:01:07.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Orders.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Orders.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Admin\\Orders.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Orders.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Admin\\Orders.cshtml.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwCkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T01:30:06.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Products\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Products\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Products\\Details.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Products\\Details.cshtml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAUwDQAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T01:09:23.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Products\\Details.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T01:07:25.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Data\\Order.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Data\\Order.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Data\\Order.cs",
+              "RelativeToolTip": "store pharmacyinch\\Data\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:43:19.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Register.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Register.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T23:03:44.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Register.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Register.cshtml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwD0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:05:59.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Cart\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Cart\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Cart\\Index.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Cart\\Index.cshtml.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwHgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:32:18.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Login.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T23:00:31.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Products\\Index.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T23:10:59.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T23:10:42.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Admin\\Users.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Users.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T23:40:18.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T00:12:38.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T00:01:56.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Products.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Products.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Admin\\Products.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Products.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Admin\\Products.cshtml.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAmwIgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:54:20.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Logout.cshtml",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Logout.cshtml",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T01:45:33.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Logout.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T01:46:20.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Data\\User.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Data\\User.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Data\\User.cs",
+              "RelativeToolTip": "store pharmacyinch\\Data\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:43:49.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Data\\Product.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Data\\Product.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Data\\Product.cs",
+              "RelativeToolTip": "store pharmacyinch\\Data\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:44:36.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Users.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Users.cshtml.cs",
+              "RelativeDocumentMoniker": "store pharmacyinch\\Pages\\Admin\\Users.cshtml.cs",
+              "ToolTip": "C:\\Users\\Anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\Pages\\Admin\\Users.cshtml.cs",
+              "RelativeToolTip": "store pharmacyinch\\Pages\\Admin\\Users.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:40:47.38Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
