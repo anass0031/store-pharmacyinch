@@ -1,0 +1,218 @@
+﻿@page
+@model store_pharmacyinch.Pages.RegisterModel
+@{
+    ViewData["Title"] = "Créer un compte";
+}
+
+<style>
+    /* --- STYLE --- */
+
+    .bg-image-register {
+        background-image: url('https://www.francebleu.fr/pikapi/images/f55b4c11-5ea4-43bc-8c70-e28e1ccc861a/1200x680?webp=false');
+        background-size: cover;
+        background-position: center;
+        min-height: 90vh;
+        position: relative;
+    }
+
+    .bg-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        /* Le filtre sombre reste pour garantir que le blanc ressorte bien */
+        background: linear-gradient(135deg, rgba(29, 133, 63, 0.85) 0%, rgba(33, 37, 41, 0.9) 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 4rem;
+        color: white; /* Force la couleur blanche par défaut */
+    }
+
+    .register-wrapper {
+        min-height: 90vh;
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .register-content {
+        width: 100%;
+        max-width: 450px;
+        padding: 2rem;
+    }
+
+    .deco-bar {
+        width: 50px;
+        height: 5px;
+        background-color: #198754;
+        margin-bottom: 1.5rem;
+        border-radius: 10px;
+    }
+
+    .form-floating > .form-control {
+        border-radius: 8px;
+        border: 1px solid #e0e0e0;
+        background-color: #f8f9fa;
+    }
+
+        .form-floating > .form-control:focus {
+            background-color: #fff;
+            border-color: #198754;
+            box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.15);
+        }
+
+    .btn-register {
+        background-color: #212529;
+        border: none;
+        padding: 14px;
+        font-weight: 600;
+        border-radius: 8px;
+        transition: all 0.3s;
+    }
+
+        .btn-register:hover {
+            background-color: #000;
+            transform: translateY(-2px);
+        }
+
+
+    .feature-list li {
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        opacity: 1; /* Opacité à 1 pour un blanc éclatant */
+    }
+
+    .feature-icon {
+        background: rgba(255,255,255,0.2); /* Fond translucide blanc */
+        border: 1px solid rgba(255,255,255,0.3); /* Bordure blanche fine */
+        border-radius: 50%;
+        padding: 8px;
+        margin-right: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white; /* Icône blanche */
+    }
+</style>
+
+<div class="container-fluid p-0">
+    <div class="row g-0">
+
+        <div class="col-lg-6 register-wrapper">
+            <div class="register-content">
+
+                <div class="deco-bar"></div>
+
+                <div class="mb-4">
+                    <h2 class="fw-bold text-dark">Nouveau Compte</h2>
+                    <p class="text-muted">Rejoignez l'équipe Pharmacy Inch.</p>
+                </div>
+
+                <form method="post">
+
+                    <div class="form-floating mb-3">
+                        <input type="text" class="form-control" id="userInput" name="Username" placeholder="Nom d'utilisateur" required>
+                        <label for="userInput">Nom d'utilisateur</label>
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <input type="email" class="form-control" id="emailInput" name="Email" placeholder="Email" required>
+                        <label for="emailInput">Adresse Email</label>
+                    </div>
+
+                    <div class="form-floating mb-4 position-relative">
+                        <input type="password" class="form-control" id="passInput" name="Password" placeholder="Mot de passe" style="padding-right: 40px;" required>
+                        <label for="passInput">Mot de passe</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-register w-100 mb-3">
+                        <i class="bi bi-person-plus-fill me-2"></i> CRÉER MON COMPTE
+                    </button>
+
+                </form>
+
+                @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                {
+                    <div class="alert alert-danger border-0 bg-danger bg-opacity-10 text-danger mt-4">
+                        <i class="bi bi-exclamation-circle me-2"></i> @Model.ErrorMessage
+                    </div>
+                }
+
+                <div class="text-center mt-5">
+                    <span class="text-muted">Déjà membre ?</span>
+                    <a href="/Login" class="fw-bold text-success text-decoration-none ms-2">Se connecter</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-lg-6 d-none d-lg-block bg-image-register">
+            <div class="bg-overlay">
+
+                <div class="w-100">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-activity fs-1 me-3 text-white"></i>
+                        <h2 class="fw-bold m-0 text-white">Innovation Santé</h2>
+                    </div>
+                    <p class="lead text-white opacity-100">Pilotez votre officine avec sérénité.</p>
+                </div>
+
+                <div class="w-100 my-4">
+                    <h4 class="mb-4 fw-bold text-white border-bottom pb-2 d-inline-block border-white">Vos Avantages Exclusifs</h4>
+
+                    <ul class="list-unstyled feature-list text-white">
+                        <li>
+                            <div class="feature-icon"><i class="bi bi-lightning-charge"></i></div>
+                            <span>Gain de temps administratif</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i class="bi bi-qr-code-scan"></i></div>
+                            <span>Traçabilité des produits 100%</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i class="bi bi-cash-coin"></i></div>
+                            <span>Optimisation de la trésorerie</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i class="bi bi-headset"></i></div>
+                            <span>Support technique prioritaire</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i class="bi bi-phone"></i></div>
+                            <span>Accès mobile sécurisé</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="w-100">
+                    <small class="text-white opacity-75">
+                        &copy; 2025 Pharmacy Inch.
+                    </small>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function togglePasswordVisibility() {
+        var passwordInput = document.getElementById("passInput");
+        var toggleIcon = document.getElementById("togglePassword");
+        if (passwordInput.type === "password") {
+            passwordInput.type = "text";
+            toggleIcon.classList.remove("bi-eye-slash");
+            toggleIcon.classList.add("bi-eye");
+        } else {
+            passwordInput.type = "password";
+            toggleIcon.classList.remove("bi-eye");
+            toggleIcon.classList.add("bi-eye-slash");
+        }
+    }
+</script>

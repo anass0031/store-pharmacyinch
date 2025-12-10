@@ -1,0 +1,228 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content=" initial-scale=1.0" />
+    <title>@ViewData["Title"] - PharmacyStore</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <style>
+        /* GLOBAL TYPOGRAPHY */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f7f6; /* Fond très léger pour tout le site */
+        }
+
+        /* --- NAVBAR DESIGN --- */
+        .navbar {
+            background-color: #198754; /* Vert Pharmacie Professionnel */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Ombre douce */
+            padding: 0.8rem 0;
+            height: 10vh;
+            
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            letter-spacing: 0.5px;
+            color: white !important;
+        }
+
+        .nav-link {
+            color: rgba(255,255,255,0.9) !important;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+        }
+
+            .nav-link:hover, .nav-link.active {
+                color: #ffffff !important;
+                transform: translateY(-1px); /* Petit effet de soulèvement */
+                text-shadow: 0 0 10px rgba(255,255,255,0.3);
+            }
+
+        /* --- BOUTONS AUTHENTIFICATION --- */
+        .btn-login {
+            color: white;
+            border: 1px solid rgba(255,255,255,0.4);
+            border-radius: 50px; /* Arrondi */
+            padding: 5px 20px;
+            transition: all 0.3s;
+        }
+
+            .btn-login:hover {
+                background-color: white;
+                color: #198754;
+            }
+
+        .btn-signup {
+            background-color: white;
+            color: #198754;
+            border-radius: 50px;
+            padding: 5px 20px;
+            font-weight: 600;
+            border: 1px solid white;
+            transition: all 0.3s;
+        }
+
+            .btn-signup:hover {
+                background-color: #f8f9fa;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 40px 0 20px 0;
+            margin-top: auto;
+        }
+
+            footer a {
+                color: #bdc3c7;
+                text-decoration: none;
+                transition: 0.3s;
+            }
+
+                footer a:hover {
+                    color: #1abc9c;
+                }
+
+        /* Correction pour le dropdown Admin en mode mobile/desktop */
+        .dropdown-menu {
+            border: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+            <div class="container">
+
+                <a class="navbar-brand d-flex align-items-center" asp-area="" asp-page="/Index">
+                    <i class="bi bi-capsule-pill me-2 fs-3"></i> PharmacyStore
+                </a>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-page="/Index">
+                                <i class="bi bi-house me-1"></i> Accueil
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-page="/Products/Index">
+                                <i class="bi bi-grid me-1"></i> Produits
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link position-relative" asp-page="/Cart/Index">
+                                <i class="bi bi-cart3 me-1"></i> Panier
+                            </a>
+                        </li>
+
+                        @if (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+                        {
+                            <li class="nav-item dropdown ms-lg-3">
+                                <a class="nav-link dropdown-toggle bg-white bg-opacity-10 rounded px-3" href="#" id="adminDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-shield-lock me-1"></i> Admin
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="adminDropdown">
+                                    <li><a class="dropdown-item" asp-page="/Admin/Users"><i class="bi bi-people me-2"></i>Utilisateurs</a></li>
+                                    <li><a class="dropdown-item" asp-page="/Admin/Categories"><i class="bi bi-tags me-2"></i>Catégories</a></li>
+                                    <li><a class="dropdown-item" asp-page="/Admin/Products"><i class="bi bi-box-seam me-2"></i>Produits</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" asp-page="/Admin/Orders"><i class="bi bi-receipt me-2"></i>Commandes</a></li>
+                                </ul>
+                            </li>
+                        }
+                    </ul>
+
+                    <ul class="navbar-nav align-items-center gap-2">
+                        @if (User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item">
+                                <span class="navbar-text text-white me-3 fw-bold">
+                                    <i class="bi bi-person-circle me-1"></i> @User.Identity.Name
+                                </span>
+                            </li>
+                            <li class="nav-item">
+                                <form method="post" asp-page="/Logout" class="d-inline">
+                                    <button type="submit" class="btn btn-sm btn-outline-light rounded-pill px-3">
+                                        <i class="bi bi-box-arrow-right"></i> Déconnexion
+                                    </button>
+                                </form>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="btn btn-sm btn-login" asp-page="/Login">Connexion</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-sm btn-signup" asp-page="/Register">Créer un compte</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main" class="flex-grow-1 w-100">
+        @RenderBody()
+    </main>
+
+    <footer class="text-center text-lg-start">
+        <div class="container p-4">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-white fw-bold">PharmacyStore</h5>
+                    <p>
+                        Votre partenaire santé de confiance. Commandez vos produits pharmaceutiques en ligne en toute sécurité.
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-white fw-bold fs-6">Liens utiles</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a asp-page="/Index">Accueil</a></li>
+                        <li><a asp-page="/Products/Index">Catalogue</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-white fw-bold fs-6">Légal</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a asp-page="/Privacy">Confidentialité</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center " style="background-color: rgba(0, 0, 0, 0.2);">
+            &copy; 2025 PharmacyStore - Tous droits réservés
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

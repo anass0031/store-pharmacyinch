@@ -1,0 +1,117 @@
+﻿@page "{id:int}"
+@model store_pharmacyinch.Pages.Products.DetailsModel
+@{
+    ViewData["Title"] = Model.Product.Name;
+}
+
+<div class="container-fluid d-flex flex-column bg-light">
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a asp-page="/Index" class="text-decoration-none text-muted">Accueil</a></li>
+                <li class="breadcrumb-item"><a asp-page="/Products/Index" class="text-decoration-none text-muted">Produits</a></li>
+                <li class="breadcrumb-item active" aria-current="page">@Model.Product.Name</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="container mb-5">
+        <div class="card shadow-lg border-0 rounded-3 overflow-hidden">
+            <div class="card-body p-0">
+                <div class="row g-0">
+
+                    <div class="col-lg-5 bg-white d-flex align-items-center justify-content-center p-4">
+                        @if (!string.IsNullOrEmpty(Model.Product.ImagePath))
+                        {
+                            <img src="@Model.Product.ImagePath" class="img-fluid rounded" style="max-height: 400px; object-fit: contain;" alt="@Model.Product.Name" />
+                        }
+                        else
+                        {
+                            <div class="text-center text-muted p-5 bg-light rounded w-100">
+                                <i class="bi bi-image" style="font-size: 4rem;"></i>
+                                <p class="mt-2">Image non disponible</p>
+                            </div>
+                        }
+                    </div>
+
+                    <div class="col-lg-7 p-5">
+                        <h1 class="display-6 fw-bold text-dark mb-3">@Model.Product.Name</h1>
+
+                        <div class="d-flex align-items-center mb-4">
+                            <span class="display-6 fw-bold text-primary me-3">@Model.Product.Price €</span>
+                            @if (Model.Product.StockQuantity > 0)
+                            {
+                                <span class="badge bg-success bg-opacity-10 text-success border border-success px-3 py-2 rounded-pill">
+                                    <i class="bi bi-check-circle-fill me-1"></i> En stock (@Model.Product.StockQuantity)
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger bg-opacity-10 text-danger border border-danger px-3 py-2 rounded-pill">
+                                    <i class="bi bi-x-circle-fill me-1"></i> Rupture de stock
+                                </span>
+                            }
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 class="text-uppercase text-muted fs-6 fw-bold">Description</h5>
+                            <p class="text-secondary lh-lg">@Model.Product.Description</p>
+                        </div>
+
+                        <hr class="my-4 text-muted opacity-25">
+
+                        @if (Model.Product.StockQuantity > 0)
+                        {
+                            <form method="post" asp-page-handler="AddToCart">
+                                <input type="hidden" name="ProductId" value="@Model.Product.Id" />
+
+                                <div class="row align-items-end g-3">
+                                    <div class="col-auto">
+                                        <label for="Quantity" class="form-label fw-bold text-muted small">Quantité</label>
+                                        <input type="number" name="Quantity" value="1" min="1" max="@Model.Product.StockQuantity"
+                                               class="form-control form-control-lg text-center border-secondary" style="width: 80px;" />
+                                    </div>
+                                    <div class="col">
+                                        <button type="submit" class="btn btn-primary btn-lg w-100 shadow-sm">
+                                            <i class="bi bi-cart-plus me-2"></i> Ajouter au panier
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        }
+                        else
+                        {
+                            <div class="alert alert-warning d-flex align-items-center" role="alert">
+                                <i class="bi bi-bell me-2 fs-4"></i>
+                                <div>
+                                    Ce produit est temporairement indisponible. Revenez plus tard !
+                                </div>
+                            </div>
+                        }
+
+                        @if (TempData["Error"] != null)
+                        {
+                            <div class="alert alert-danger mt-3 shadow-sm">
+                                <i class="bi bi-exclamation-triangle-fill me-2"></i> @TempData["Error"]
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4 text-center text-md-start">
+            <a asp-page="/Products/Index" class="btn btn-outline-secondary">
+                <i class="bi bi-arrow-left me-2"></i> Continuer mes achats
+            </a>
+        </div>
+    </div>
+
+    <div class="flex-grow-1"></div>
+</div>
+
+<style>
+    .container-fluid {
+        min-height: 90vh;
+    }
+</style>
