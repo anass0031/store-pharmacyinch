@@ -23,7 +23,10 @@ namespace store_pharmacyinch
                     options.LoginPath = "/Login";
                     options.LogoutPath = "/Logout";
                     options.AccessDeniedPath = "/AccessDenied";
+<<<<<<< HEAD
                  
+=======
+>>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
                 });
 
             builder.Services.AddAuthorization();
@@ -46,7 +49,11 @@ namespace store_pharmacyinch
 
         private static void InitializeDatabase()
         {
+<<<<<<< HEAD
             string conn = "Data Source=LEGION\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
+=======
+            string conn = "Data Source=DESKTOP-PQ9PVQK\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
+>>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
             using (var con = new SqlConnection(conn))
             {
                 con.Open();
@@ -84,7 +91,11 @@ namespace store_pharmacyinch
                 Execute(con, createProducts);
 
 
+<<<<<<< HEAD
                 string createOrders = @"
+=======
+                string createCart = @"
+>>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
                 IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='Orders' AND xtype='U')
                 CREATE TABLE Orders (
                     Id INT PRIMARY KEY IDENTITY(1,1),
@@ -95,7 +106,11 @@ namespace store_pharmacyinch
                     CreatedAt DATETIME DEFAULT GETDATE(),
                     Status NVARCHAR(50) DEFAULT 'Pending'
                 )";
+<<<<<<< HEAD
                 Execute(con, createOrders);
+=======
+                Execute(con, createCart);
+>>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
 
                 string insertCategories = @"
                 IF NOT EXISTS (SELECT * FROM Categories)

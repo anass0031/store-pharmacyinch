@@ -9,7 +9,11 @@ namespace store_pharmacyinch.Pages.Products
 {
     public class DetailsModel : PageModel
     {
+<<<<<<< HEAD
         private string conn = "Data Source=LEGION\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
+=======
+        private string conn = "Data Source=DESKTOP-PQ9PVQK\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
+>>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
 
         [BindProperty]
         public Product Product { get; set; }
@@ -88,8 +92,12 @@ namespace store_pharmacyinch.Pages.Products
                         cmdInsert.Parameters.AddWithValue("@total", price * Quantity);
                         cmdInsert.ExecuteNonQuery();
 
+<<<<<<< HEAD
                         // Diminuer stock 
                         /*
+=======
+                       /* // Diminuer stock
+>>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
                         var cmdUpdateStock = new SqlCommand(
                             "UPDATE Products SET StockQuantity = StockQuantity - @qty WHERE Id=@id", con);
                         cmdUpdateStock.Parameters.AddWithValue("@qty", Quantity);

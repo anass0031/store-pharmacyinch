@@ -1,6 +1,7 @@
 ﻿@page
 @model store_pharmacyinch.Pages.LoginModel
 @{
+<<<<<<< HEAD
     ViewData["Title"] = "Connexion Sécurisée";
 }
 
@@ -158,3 +159,36 @@
         }
     }
 </script>
+=======
+}
+<div class="container-fluid min-vh-100 d-flex flex-column justify-content-center">
+    <div class="row justify-content-center align-items-end">
+        <!-- align-items-end aligne verticalement en bas -->
+        <div class="col-md-6 col-lg-4 mb-5">
+            <!-- mb-5 pour espace avant footer -->
+            <h2 class="text-center mb-4">Login</h2>
+            <form method="post" class="card p-4 shadow">
+                <label class="form-label">Username:</label>
+                <input type="text"
+                       class="form-control mb-3"
+                       name="Username"
+                       placeholder="Username"
+                       required />
+                <label class="form-label">password:</label>
+                <input type="password"
+                       class="form-control mb-3"
+                       name="Password"
+                       placeholder="Password"
+                       required />
+                <button type="submit" class="btn btn-primary w-100">Login</button>
+            </form>
+            @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+            {
+                <div class="alert alert-danger mt-3">
+                    @Model.ErrorMessage
+                </div>
+            }
+        </div>
+    </div>
+</div>
+>>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19

@@ -7,7 +7,11 @@ namespace store_pharmacyinch.Pages.Admin
     public class UsersModel : PageModel
     {
         public List<User> Users { get; set; } = new();
+<<<<<<< HEAD
         private string conn = "Data Source=LEGION\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
+=======
+        private string conn = "Data Source=DESKTOP-PQ9PVQK\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
+>>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
 
         public void OnGet()
         {
