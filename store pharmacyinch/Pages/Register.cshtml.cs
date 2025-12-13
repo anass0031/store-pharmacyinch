@@ -16,11 +16,8 @@ namespace store_pharmacyinch.Pages
 
         public async Task<IActionResult> OnPost(string Username, string Email, string Password)
         {
-<<<<<<< HEAD
-            string conn = "Data Source=LEGION\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
-=======
             string conn = "Data Source=DESKTOP-PQ9PVQK\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
 
             using (SqlConnection con = new SqlConnection(conn))
             {
@@ -57,7 +54,7 @@ namespace store_pharmacyinch.Pages
                     var identity = new ClaimsIdentity(claims, CookieAuthenticationDefaults.AuthenticationScheme);
                     await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, new ClaimsPrincipal(identity));
 
-                    return RedirectToPage("/Cart/Index");
+                    return RedirectToPage("/Products/Index");
                 }
                 catch (SqlException)
                 {

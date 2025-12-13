@@ -17,11 +17,8 @@ namespace store_pharmacyinch.Pages.Products
             Search = search;
             CategoryId = categoryId;
 
-<<<<<<< HEAD
-            string conn = "Data Source=LEGION\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
-=======
             string conn = "Data Source=DESKTOP-PQ9PVQK\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
             using (SqlConnection con = new SqlConnection(conn))
             {
                 con.Open();

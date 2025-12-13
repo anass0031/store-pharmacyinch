@@ -3,17 +3,20 @@
 @{
     ViewData["Title"] = Model.Product.Name;
 }
+@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Antiforgery
+@{
+    var token = Antiforgery.GetAndStoreTokens(HttpContext).RequestToken;
+}
 
-<<<<<<< HEAD
 <div class="container-fluid d-flex flex-column bg-light">
-=======
-<div class="container-fluid min-vh-100 d-flex flex-column bg-light">
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
     <div class="container mt-4">
         <nav aria-label="breadcrumb">
             <ol class="breadcrumb">
-                <li class="breadcrumb-item"><a asp-page="/Index" class="text-decoration-none text-muted">Accueil</a></li>
-                <li class="breadcrumb-item"><a asp-page="/Products/Index" class="text-decoration-none text-muted">Produits</a></li>
+                <li class="breadcrumb-item"><a asp-page="/Index" class="text-decoration-none text-muted">Accueil</a>
+                </li>
+                <li class="breadcrumb-item"><a asp-page="/Products/Index"
+                        class="text-decoration-none text-muted">Produits</a></li>
                 <li class="breadcrumb-item active" aria-current="page">@Model.Product.Name</li>
             </ol>
         </nav>
@@ -23,100 +26,214 @@
         <div class="card shadow-lg border-0 rounded-3 overflow-hidden">
             <div class="card-body p-0">
                 <div class="row g-0">
-
                     <div class="col-lg-5 bg-white d-flex align-items-center justify-content-center p-4">
-                        @if (!string.IsNullOrEmpty(Model.Product.ImagePath))
-                        {
-                            <img src="@Model.Product.ImagePath" class="img-fluid rounded" style="max-height: 400px; object-fit: contain;" alt="@Model.Product.Name" />
-                        }
-                        else
-                        {
-                            <div class="text-center text-muted p-5 bg-light rounded w-100">
-                                <i class="bi bi-image" style="font-size: 4rem;"></i>
-                                <p class="mt-2">Image non disponible</p>
-                            </div>
-                        }
-                    </div>
-
-                    <div class="col-lg-7 p-5">
-                        <h1 class="display-6 fw-bold text-dark mb-3">@Model.Product.Name</h1>
-
-                        <div class="d-flex align-items-center mb-4">
-<<<<<<< HEAD
-                            <span class="display-6 fw-bold text-primary me-3">@Model.Product.Price €</span>
-=======
-                            <span class="display-6 fw-bold text-primary me-3">@Model.Product.Price MAD</span>
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
-                            @if (Model.Product.StockQuantity > 0)
+                        <div class="row g-0">
+                            @if (!string.IsNullOrEmpty(Model.Product.ImagePath))
                             {
-                                <span class="badge bg-success bg-opacity-10 text-success border border-success px-3 py-2 rounded-pill">
-                                    <i class="bi bi-check-circle-fill me-1"></i> En stock (@Model.Product.StockQuantity)
-                                </span>
+                                <img src="@Model.Product.ImagePath" class="img-fluid rounded"
+                                    style="max-height: 400px; object-fit: contain;" alt="@Model.Product.Name" />
                             }
                             else
                             {
-                                <span class="badge bg-danger bg-opacity-10 text-danger border border-danger px-3 py-2 rounded-pill">
-                                    <i class="bi bi-x-circle-fill me-1"></i> Rupture de stock
-                                </span>
+
+                                <div class="text-center text-muted p-5 bg-light rounded w-100"><i class="bi bi-image"
+                                        style="font-size: 4rem;"></i>
+                                    <p class="mt-2">Image non disponible</p>
+                                </div>
+                            }
+
+                            <div class="container text-center text-md-start mb-4 mt-5">
+                                <a asp-page="/Products/Index" class="btn btn-outline-secondary"><i
+                                        class="bi bi-arrow-left me-2"></i> Continuer mes achats</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7 p-5">
+                        <h1 class="display-6 fw-bold text-dark mb-3">@Model.Product.Name</h1>
+                        <div class="d-flex align-items-center mb-4">
+                            <span class="display-6 fw-bold text-primary me-3">@Model.Product.Price MAD</span>
+                            @if (Model.Product.StockQuantity > 0)
+                            {
+                                <span
+                                    class="badge bg-success bg-opacity-10 text-success border border-success px-3 py-2 rounded-pill"><i
+                                        class="bi bi-check-circle-fill me-1"></i> En stock
+                                    (@Model.Product.StockQuantity)</span>
+                            }
+                            else
+                            {
+
+                                <span
+                                    class="badge bg-danger bg-opacity-10 text-danger border border-danger px-3 py-2 rounded-pill"><i
+                                        class="bi bi-x-circle-fill me-1"></i> Rupture de stock</span>
                             }
                         </div>
-
                         <div class="mb-4">
                             <h5 class="text-uppercase text-muted fs-6 fw-bold">Description</h5>
                             <p class="text-secondary lh-lg">@Model.Product.Description</p>
                         </div>
-
                         <hr class="my-4 text-muted opacity-25">
-
                         @if (Model.Product.StockQuantity > 0)
                         {
                             <form method="post" asp-page-handler="AddToCart">
                                 <input type="hidden" name="ProductId" value="@Model.Product.Id" />
-
                                 <div class="row align-items-end g-3">
-                                    <div class="col-auto">
-                                        <label for="Quantity" class="form-label fw-bold text-muted small">Quantité</label>
-                                        <input type="number" name="Quantity" value="1" min="1" max="@Model.Product.StockQuantity"
-                                               class="form-control form-control-lg text-center border-secondary" style="width: 80px;" />
-                                    </div>
-                                    <div class="col">
-                                        <button type="submit" class="btn btn-primary btn-lg w-100 shadow-sm">
-                                            <i class="bi bi-cart-plus me-2"></i> Ajouter au panier
-                                        </button>
-                                    </div>
+                                    <div class="col-auto"><label for="Quantity"
+                                            class="form-label fw-bold text-muted small">Quantité</label><input type="number"
+                                            name="Quantity" value="1" min="1" max="@Model.Product.StockQuantity"
+                                            class="form-control form-control-lg text-center border-secondary"
+                                            style="width: 80px;" /></div>
+                                    <div class="col"><button type="submit" class="btn btn-primary btn-lg w-100 shadow-sm"><i
+                                                class="bi bi-cart-plus me-2"></i> Ajouter au panier</button></div>
                                 </div>
                             </form>
                         }
                         else
                         {
-                            <div class="alert alert-warning d-flex align-items-center" role="alert">
-                                <i class="bi bi-bell me-2 fs-4"></i>
-                                <div>
-                                    Ce produit est temporairement indisponible. Revenez plus tard !
-                                </div>
-                            </div>
-                        }
 
-                        @if (TempData["Error"] != null)
-                        {
-                            <div class="alert alert-danger mt-3 shadow-sm">
-                                <i class="bi bi-exclamation-triangle-fill me-2"></i> @TempData["Error"]
+                            <div class="alert alert-warning d-flex align-items-center" role="alert"><i
+                                    class="bi bi-bell me-2 fs-4"></i>
+                                <div>Ce produit est temporairement indisponible.</div>
                             </div>
                         }
                     </div>
                 </div>
             </div>
         </div>
+    </div>
 
-        <div class="mt-4 text-center text-md-start">
-            <a asp-page="/Products/Index" class="btn btn-outline-secondary">
-                <i class="bi bi-arrow-left me-2"></i> Continuer mes achats
-            </a>
+    <div class="container mb-5">
+        <div class="row">
+            <div class="col-12">
+                <h3 class="mb-4 border-bottom pb-2">Avis Clients</h3>
+            </div>
+
+            <div class="col-md-7" id="reviews-container">
+                @if (Model.Reviews != null && Model.Reviews.Count > 0)
+                {
+                    @foreach (var review in Model.Reviews)
+                    {
+                        <div class="card mb-3 shadow-sm border-0 review-card" id="review-@review.Id">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <div>
+                                        <h6 class="card-subtitle fw-bold text-primary mb-1"><i
+                                                class="bi bi-person-circle me-2"></i>@review.Username</h6>
+                                        <small class="text-muted"
+                                            id="review-date-@review.Id">@review.CreatedAt.ToString("dd/MM/yyyy")</small>
+                                    </div>
+
+                                    @if (Model.CurrentUserId == review.UserId)
+                                    {
+                                        <div>
+                                            <button type="button" class="btn btn-outline-primary btn-sm border-0 me-1"
+                                                onclick="openEditModal(@review.Id, @review.Rating, this)"
+                                                data-comment="@review.Comment">
+                                                <i class="bi bi-pencil-square"></i>
+                                            </button>
+
+                                            <button onclick="deleteReview(@review.Id)"
+                                                class="btn btn-outline-danger btn-sm border-0">
+                                                <i class="bi bi-trash"></i>
+                                            </button>
+                                        </div>
+                                    }
+                                </div>
+
+                                <div class="mb-2 text-warning" id="review-stars-@review.Id">
+                                    @for (int i = 1; i <= 5; i++)
+                                    {
+                                        if (i <= review.Rating)
+                                        {
+                                            <i class="bi bi-star-fill"></i>
+                                        }
+                                        else
+                                        {
+
+                                            <i class="bi bi-star"></i>
+                                        }
+                                    }
+                                </div>
+
+                                <p class="card-text text-secondary" id="review-comment-@review.Id">@review.Comment</p>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="alert alert-light text-center border" id="no-reviews-alert" role="alert">Aucun avis pour ce
+                        produit pour le moment.</div>
+                }
+            </div>
+
+            <div class="col-md-5">
+                <div class="card bg-light border-0 p-4 sticky-top" style="top: 20px; z-index: 1;">
+                    <h5 class="card-title mb-3">Laisser un avis</h5>
+                    <form id="review-form" onsubmit="submitReview(event)" method="post">
+                        <input type="hidden" name="__RequestVerificationToken" value="@token" />
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Votre note</label>
+                            <select asp-for="NewRating" class="form-select" required>
+                                <option value="" disabled selected>Choisir...</option>
+                                <option value="5">⭐⭐⭐⭐⭐ (Excellent)</option>
+                                <option value="4">⭐⭐⭐⭐ (Très bien)</option>
+                                <option value="3">⭐⭐⭐ (Moyen)</option>
+                                <option value="2">⭐⭐ (Décevant)</option>
+                                <option value="1">⭐ (Mauvais)</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Votre commentaire</label>
+                            <textarea asp-for="NewComment" class="form-control" rows="4"
+                                placeholder="Partagez votre expérience..." required></textarea>
+                        </div>
+                        <div id="js-error-message" class="text-danger mb-2" style="display:none;"></div>
+                        <button type="submit" class="btn btn-primary w-100"><i class="bi bi-send-fill me-2"></i>Publier
+                            l'avis</button>
+                    </form>
+                </div>
+            </div>
         </div>
     </div>
 
+    <div class="modal fade" id="editReviewModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Modifier votre avis</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="edit-review-form">
+                        <input type="hidden" id="edit-review-id" name="reviewId" />
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Note</label>
+                            <select id="edit-review-rating" name="rating" class="form-select" required>
+                                <option value="5">⭐⭐⭐⭐⭐ (Excellent)</option>
+                                <option value="4">⭐⭐⭐⭐ (Très bien)</option>
+                                <option value="3">⭐⭐⭐ (Moyen)</option>
+                                <option value="2">⭐⭐ (Décevant)</option>
+                                <option value="1">⭐ (Mauvais)</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Commentaire</label>
+                            <textarea id="edit-review-comment" name="comment" class="form-control" rows="4"
+                                required></textarea>
+                        </div>
+                        <div id="edit-error-msg" class="text-danger mb-2" style="display:none;"></div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-primary" onclick="submitEditReview()">Enregistrer</button>
+                </div>
+            </div>
+        </div>
+    </div>
     <div class="flex-grow-1"></div>
-<<<<<<< HEAD
 </div>
 
 <style>
@@ -124,6 +241,117 @@
         min-height: 90vh;
     }
 </style>
-=======
-</div>
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
+@section Scripts {
+    <script>
+        // 1. AJOUTER AVIS (Inchangé, juste condensé pour la lisibilité)
+        function submitReview(e) {
+            e.preventDefault();
+            var form = e.target, btn = form.querySelector('button');
+            var formData = new FormData(form);
+            btn.disabled = true; btn.innerHTML = 'Envoi...';
+
+            fetch(location.pathname + "?handler=AddReview", {
+                method: 'POST', body: formData,
+                headers: { 'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value }
+            })
+                .then(r => r.json())
+                .then(d => {
+                    btn.disabled = false; btn.innerHTML = '<i class="bi bi-send-fill me-2"></i>Publier';
+                    if (d.success) {
+                        location.reload(); // Pour simplifier l'ajout et avoir les IDs corrects pour edit/delete, on reload ou on gère le DOM complexe
+                    } else {
+                        document.getElementById('js-error-message').innerText = d.message;
+                        document.getElementById('js-error-message').style.display = 'block';
+                    }
+                });
+        }
+
+        // 2. SUPPRIMER AVIS
+        function deleteReview(id) {
+            if (!confirm("Supprimer cet avis ?")) return;
+            var fd = new FormData(); fd.append("reviewId", id);
+            fetch(location.pathname + "?handler=DeleteReview", {
+                method: 'POST', body: fd,
+                headers: { 'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value }
+            }).then(r => r.json()).then(d => {
+                if (d.success) {
+                    let card = document.getElementById('review-' + id);
+                    card.style.opacity = "0"; setTimeout(() => card.remove(), 500);
+                } else alert(d.message);
+            });
+        }
+
+        // 3. OUVRIR LA MODALE D'EDITION
+        var editModal; // Variable pour stocker l'instance Bootstrap de la modale
+
+        function openEditModal(id, rating, btnElement) {
+            // On récupère le commentaire stocké dans l'attribut data-comment du bouton
+            var comment = btnElement.getAttribute('data-comment');
+
+            // On remplit le formulaire de la modale
+            document.getElementById('edit-review-id').value = id;
+            document.getElementById('edit-review-rating').value = rating;
+            document.getElementById('edit-review-comment').value = comment;
+            document.getElementById('edit-error-msg').style.display = 'none';
+
+            // On ouvre la modale via Bootstrap
+            var modalEl = document.getElementById('editReviewModal');
+            editModal = new bootstrap.Modal(modalEl);
+            editModal.show();
+        }
+
+        // 4. ENVOYER LA MODIFICATION
+        function submitEditReview() {
+            var id = document.getElementById('edit-review-id').value;
+            var rating = document.getElementById('edit-review-rating').value;
+            var comment = document.getElementById('edit-review-comment').value;
+
+            var fd = new FormData();
+            fd.append("reviewId", id);
+            fd.append("rating", rating);
+            fd.append("comment", comment);
+
+            fetch(location.pathname + "?handler=EditReview", {
+                method: 'POST',
+                body: fd,
+                headers: { 'RequestVerificationToken': document.querySelector('input[name="__RequestVerificationToken"]').value }
+            })
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        // Fermer la modale
+                        editModal.hide();
+
+                        // Mettre à jour l'interface SANS recharger
+                        // 1. Mettre à jour le texte
+                        document.getElementById('review-comment-' + id).innerText = data.comment;
+
+                        // 2. Mettre à jour la date
+                        document.getElementById('review-date-' + id).innerText = data.date;
+
+                        // 3. Mettre à jour les étoiles
+                        let starsHtml = '';
+                        for (let i = 1; i <= 5; i++) {
+                            starsHtml += (i <= data.rating) ? '<i class="bi bi-star-fill"></i> ' : '<i class="bi bi-star"></i> ';
+                        }
+                        document.getElementById('review-stars-' + id).innerHTML = starsHtml;
+
+                        // 4. Mettre à jour l'attribut data-comment du bouton Edit (pour la prochaine fois)
+                        // On cherche le bouton edit dans la card spécifique
+                        let card = document.getElementById('review-' + id);
+                        let btn = card.querySelector('.btn-outline-primary');
+                        btn.setAttribute('data-comment', data.comment);
+                        // On met aussi à jour l'onclick pour la note
+                        btn.setAttribute('onclick', `openEditModal(${id}, ${data.rating}, this)`);
+
+                    } else {
+                        let err = document.getElementById('edit-error-msg');
+                        err.innerText = data.message;
+                        err.style.display = 'block';
+                    }
+                })
+                .catch(e => console.error(e));
+        }
+    </script>
+}

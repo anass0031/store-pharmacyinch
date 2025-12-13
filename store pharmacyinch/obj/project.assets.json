@@ -1598,31 +1598,11 @@
     ]
   },
   "packageFolders": {
-<<<<<<< HEAD
-    "C:\\Users\\ANASS\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
-=======
     "C:\\Users\\anass\\.nuget\\packages\\": {}
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-<<<<<<< HEAD
-      "projectUniqueName": "C:\\Users\\ANASS\\OneDrive\\Desktop\\store pharmacyinch\\store pharmacyinch\\store pharmacyinch.csproj",
-      "projectName": "store pharmacyinch",
-      "projectPath": "C:\\Users\\ANASS\\OneDrive\\Desktop\\store pharmacyinch\\store pharmacyinch\\store pharmacyinch.csproj",
-      "packagesPath": "C:\\Users\\ANASS\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ANASS\\OneDrive\\Desktop\\store pharmacyinch\\store pharmacyinch\\obj\\",
-      "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
-      "configFilePaths": [
-        "C:\\Users\\ANASS\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
-=======
       "projectUniqueName": "C:\\Users\\anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\store pharmacyinch.csproj",
       "projectName": "store pharmacyinch",
       "projectPath": "C:\\Users\\anass\\Desktop\\store pharmacyinch\\store pharmacyinch\\store pharmacyinch.csproj",
@@ -1631,16 +1611,11 @@
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\anass\\AppData\\Roaming\\NuGet\\NuGet.Config"
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
       ],
       "originalTargetFrameworks": [
         "net8.0"
       ],
       "sources": {
-<<<<<<< HEAD
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-=======
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -1658,12 +1633,7 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-<<<<<<< HEAD
-      },
-      "SdkAnalysisLevel": "10.0.100"
-=======
       }
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
     },
     "frameworks": {
       "net8.0": {
@@ -1693,11 +1663,7 @@
             "privateAssets": "all"
           }
         },
-<<<<<<< HEAD
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
-=======
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
       }
     }
   }

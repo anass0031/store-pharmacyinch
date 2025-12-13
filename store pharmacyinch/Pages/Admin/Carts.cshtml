@@ -1,4 +1,4 @@
-﻿@page
+@page
 @model store_pharmacyinch.Pages.Admin.CartsModel
 @{
     ViewData["Title"] = "Gestion des commandes";
@@ -42,8 +42,8 @@
                                             <td>@o.Username</td>
                                             <td>@o.ProductName</td>
                                             <td>@o.Quantity</td>
-                                            <td>@o.Price €</td>
-                                            <td>@o.Total €</td>
+                                            <td>@o.Price MAD</td>
+                                            <td>@o.Total MAD</td>
                                             <td>@o.CreatedAt.ToString("g")</td>
                                             <td>
                                                 <span class="badge
@@ -55,7 +55,7 @@
                                             </td>
                                             <td>
                                                 <form method="post" class="d-flex gap-1">
-                                                    <input type="hidden" name="OrderId" value="@o.Id" />
+                                                    <input type="hidden" name="CartId" value="@o.Id" />
                                                     <select name="Status" class="form-select form-select-sm">
                                                         <option value="Pending" selected="@(o.Status == "Pending")">Pending</option>
                                                         <option value="Shipped" selected="@(o.Status == "Shipped")">Shipped</option>

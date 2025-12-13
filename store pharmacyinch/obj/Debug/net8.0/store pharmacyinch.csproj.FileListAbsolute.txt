@@ -83,7 +83,6 @@ C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\ap
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\appsettings.json
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\store pharmacyinch.staticwebassets.runtime.json
 <<<<<<< HEAD
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\store pharmacyinch.staticwebassets.endpoints.json
 =======
 >>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\store pharmacyinch.exe
@@ -137,10 +136,6 @@ C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\ru
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.csproj.AssemblyReference.cache
-<<<<<<< HEAD
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\rpswa.dswa.cache.json
-=======
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.AssemblyInfoInputs.cache
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.AssemblyInfo.cs
@@ -148,32 +143,17 @@ C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\st
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.RazorAssemblyInfo.cache
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.RazorAssemblyInfo.cs
-<<<<<<< HEAD
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\rjimswa.dswa.cache.json
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
-=======
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\scopedcss\bundle\store pharmacyinch.styles.css
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\scopedcss\projectbundle\store pharmacyinch.bundle.scp.css
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.build.json
-<<<<<<< HEAD
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.development.json
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\swae.build.ex.cache
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
-=======
-C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.development.json
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store ph.57DC3CD2.Up2Date
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.dll
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\refint\store pharmacyinch.dll
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.pdb
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.genruntimeconfig.cache
 C:\Users\Anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\ref\store pharmacyinch.dll
-<<<<<<< HEAD
 C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\appsettings.Development.json
 C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\appsettings.json
 C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\bin\Debug\net8.0\store pharmacyinch.staticwebassets.runtime.json
@@ -254,11 +234,10 @@ C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\
 C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
 C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\swae.build.ex.cache
-C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
-=======
 C:\Users\anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets\msbuild.store pharmacyinch.Microsoft.AspNetCore.StaticWebAssets.props
 C:\Users\anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets\msbuild.build.store pharmacyinch.props
 C:\Users\anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.store pharmacyinch.props
 C:\Users\anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.store pharmacyinch.props
 C:\Users\anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\staticwebassets.pack.json
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+C:\Users\ANASS\OneDrive\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.sourcelink.json
+C:\Users\anass\Desktop\store pharmacyinch\store pharmacyinch\obj\Debug\net8.0\store pharmacyinch.sourcelink.json

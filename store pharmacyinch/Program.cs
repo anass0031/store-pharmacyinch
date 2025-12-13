@@ -23,10 +23,6 @@ namespace store_pharmacyinch
                     options.LoginPath = "/Login";
                     options.LogoutPath = "/Logout";
                     options.AccessDeniedPath = "/AccessDenied";
-<<<<<<< HEAD
-                 
-=======
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
                 });
 
             builder.Services.AddAuthorization();
@@ -41,7 +37,7 @@ namespace store_pharmacyinch
             app.UseAuthorization();
             app.MapRazorPages();
 
-            
+
             InitializeDatabase();
 
             app.Run();
@@ -49,11 +45,8 @@ namespace store_pharmacyinch
 
         private static void InitializeDatabase()
         {
-<<<<<<< HEAD
-            string conn = "Data Source=LEGION\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
-=======
             string conn = "Data Source=DESKTOP-PQ9PVQK\\SQLEXPRESS;Initial Catalog=PharmacyStore;Integrated Security=True;TrustServerCertificate=True;";
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
             using (var con = new SqlConnection(conn))
             {
                 con.Open();
@@ -90,14 +83,10 @@ namespace store_pharmacyinch
                 )";
                 Execute(con, createProducts);
 
+                string createCarts = @"
 
-<<<<<<< HEAD
-                string createOrders = @"
-=======
-                string createCart = @"
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
-                IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='Orders' AND xtype='U')
-                CREATE TABLE Orders (
+                IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='Carts' AND xtype='U')
+                CREATE TABLE Carts (
                     Id INT PRIMARY KEY IDENTITY(1,1),
                     UserId INT FOREIGN KEY REFERENCES Users(Id),
                     ProductId INT FOREIGN KEY REFERENCES Products(Id),
@@ -106,11 +95,34 @@ namespace store_pharmacyinch
                     CreatedAt DATETIME DEFAULT GETDATE(),
                     Status NVARCHAR(50) DEFAULT 'Pending'
                 )";
-<<<<<<< HEAD
+
+                Execute(con, createCarts);
+
+                // 1. Create the main Orders table
+                string createOrders = @"
+                IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='Orders' AND xtype='U')
+                CREATE TABLE Orders (
+                    Id INT PRIMARY KEY IDENTITY(1,1),
+                    UserId INT FOREIGN KEY REFERENCES Users(Id),
+                    OrderDate DATETIME DEFAULT GETDATE(),
+                    TotalAmount DECIMAL(10,2) NOT NULL,
+                    Status NVARCHAR(50) DEFAULT 'Pending',
+                    ShippingAddress NVARCHAR(MAX)
+                )";
+
                 Execute(con, createOrders);
-=======
-                Execute(con, createCart);
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
+                string createOrderDetails = @"
+                IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='OrderDetails' AND xtype='U')
+                CREATE TABLE OrderDetails (
+                    Id INT PRIMARY KEY IDENTITY(1,1),
+                    OrderId INT FOREIGN KEY REFERENCES Orders(Id),
+                    ProductId INT FOREIGN KEY REFERENCES Products(Id),
+                    Quantity INT NOT NULL,
+                    UnitPrice DECIMAL(10,2) NOT NULL
+                )";
+
+                Execute(con, createOrderDetails);
 
                 string insertCategories = @"
                 IF NOT EXISTS (SELECT * FROM Categories)
@@ -122,6 +134,19 @@ namespace store_pharmacyinch
                 END";
                 Execute(con, insertCategories);
 
+                string createReviews = @"
+                    IF NOT EXISTS (SELECT * FROM sysobjects WHERE name='ProductReviews' AND xtype='U')
+                    CREATE TABLE ProductReviews (
+                    Id INT PRIMARY KEY IDENTITY(1,1),
+                    ProductId INT FOREIGN KEY REFERENCES Products(Id),
+                    UserId INT FOREIGN KEY REFERENCES Users(Id),
+                    Rating INT NOT NULL CHECK (Rating >= 1 AND Rating <= 5),
+                    Comment NVARCHAR(MAX),
+                    CreatedAt DATETIME DEFAULT GETDATE()
+)               ";
+
+                Execute(con, createReviews);
+
                 string insertAdmin = @"
                 IF NOT EXISTS (SELECT * FROM Users WHERE Username='admin')
                 INSERT INTO Users (Username, Email, PasswordHash, IsAdmin)
@@ -130,7 +155,7 @@ namespace store_pharmacyinch
             }
         }
 
-       
+
         private static void Execute(SqlConnection conn, string sql)
         {
             using (SqlCommand cmd = new SqlCommand(sql, conn))

@@ -1,9 +1,5 @@
 ﻿@page
-@model store_pharmacyinch.Pages.Cart.IndexModel
-<<<<<<< HEAD
-=======
-@Html.AntiForgeryToken()
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+@model store_pharmacyinch.Pages.ShoppingCart.IndexModel
 @{
     ViewData["Title"] = "Mon Panier";
 }
@@ -14,29 +10,20 @@
     return;
 }
 
-<<<<<<< HEAD
+
 <div class="container-fluid bg-light py-5">
-=======
-<div class="container-fluid min-vh-100 bg-light py-5">
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
     <div class="container">
 
         <div class="mb-4">
             <h2 class="fw-bold text-dark">Mon Panier</h2>
             <p class="text-muted">
-<<<<<<< HEAD
-                Il y a <span class="fw-bold text-primary">@Model.Orders.Count</span> article(s) dans votre panier.
-            </p>
-        </div>
-
-        @if (!Model.Orders.Any())
-=======
                 Il y a <span class="fw-bold text-primary">@Model.Carts.Count</span> article(s) dans votre panier.
             </p>
         </div>
 
         @if (!Model.Carts.Any())
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
         {
             <div class="text-center py-5 bg-white rounded-4 shadow-sm">
                 <div class="mb-4">
@@ -67,13 +54,11 @@
                                     </tr>
                                 </thead>
                                 <tbody>
-<<<<<<< HEAD
-                                    @foreach (var order in Model.Orders)
-=======
-                                    @foreach (var order in Model.Carts)
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
+                                    @foreach (var cart in Model.Carts)
+
                                     {
-                                        var product = Model.ProductDetails[order.Id];
+                                        var product = Model.ProductDetails[cart.Id];
                                         <tr class="border-bottom">
                                             <td class="ps-4 py-4">
                                                 <div class="d-flex align-items-center">
@@ -93,10 +78,9 @@
                                                                 @product.Name
                                                             </a>
                                                         </h6>
-<<<<<<< HEAD
+
                                                         <small class="text-muted">Réf: #@product.Id</small>
-=======
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
                                                     </div>
                                                 </div>
                                             </td>
@@ -106,58 +90,31 @@
                                             </td>
 
                                             <td>
-<<<<<<< HEAD
                                                 <div class="input-group input-group-sm" style="width: 100px;">
                                                     <button class="btn btn-outline-secondary" type="button"
-                                                        onclick="updateQuantity(@order.Id, -1)">-</button>
+                                                        onclick="updateQuantity(@cart.Id, -1)">-</button>
 
-                                                    <input type="text" id="qty-@order.Id"
-                                                        class="form-control text-center bg-white" value="@order.Quantity"
+                                                    <input type="text" id="qty-@cart.Id"
+                                                        class="form-control text-center bg-white" value="@cart.Quantity"
                                                         readonly>
 
                                                     <button class="btn btn-outline-secondary" type="button"
-                                                        onclick="updateQuantity(@order.Id, 1)">+</button>
+                                                        onclick="updateQuantity(@cart.Id, 1)">+</button>
                                                 </div>
                                             </td>
 
                                             <td class="text-end pe-4 fw-bold text-primary fs-5">
-                                                <span id="total-@order.Id">@order.Total.ToString("N2") MAD</span>
+                                                <span id="total-@cart.Id">@cart.Total.ToString("N2") MAD</span>
                                             </td>
 
                                             <td class="text-end pe-4">
-                                                <form method="post" asp-page-handler="DeleteFromCart" asp-route-id="@order.Id">
+                                                <form method="post" asp-page-handler="DeleteFromCart" asp-route-id="@cart.Id">
                                                     <button type="submit" class="btn btn-link text-danger p-0" title="Supprimer"
                                                         onclick="return confirm('Voulez-vous vraiment retirer cet article ?');">
                                                         <i class="bi bi-trash"></i>
                                                     </button>
                                                 </form>
                                             </td>
-=======
-        <div class="input-group input-group-sm" style="width: 100px;">
-            <button class="btn btn-outline-secondary" type="button" 
-                    onclick="updateQuantity(@order.Id, -1)">-</button>
-            
-            <input type="text" id="qty-@order.Id" class="form-control text-center bg-white" 
-                   value="@order.Quantity" readonly>
-            
-            <button class="btn btn-outline-secondary" type="button" 
-                    onclick="updateQuantity(@order.Id, 1)">+</button>
-        </div>
-    </td>
-
-                                            <td class="text-end pe-4 fw-bold text-primary fs-5">
-        <span id="total-@order.Id">@order.Total.ToString("N2") MAD</span>
-    </td>
-
-                                            <td class="text-end pe-4">
-    <form method="post" asp-page-handler="DeleteFromCart" asp-route-id="@order.Id">
-        <button type="submit" class="btn btn-link text-danger p-0" title="Supprimer" 
-                onclick="return confirm('Voulez-vous vraiment retirer cet article ?');">
-            <i class="bi bi-trash"></i>
-        </button>
-    </form>
-</td>
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
                                         </tr>
                                     }
                                 </tbody>
@@ -179,13 +136,8 @@
 
                             <div class="d-flex justify-content-between mb-2 text-muted">
                                 <span>Sous-total</span>
-<<<<<<< HEAD
-                                <span id="cart-subtotal-display">@Model.Orders.Sum(o => o.Total).ToString("N2") MAD</span>
-=======
-                                <span id="cart-subtotal-display">
-        @Model.Carts.Sum(o => o.Total).ToString("N2") MAD
-    </span>
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+                                <span id="cart-subtotal-display">@Model.Carts.Sum(o => o.Total).ToString("N2") MAD</span>
+
                             </div>
                             <div class="d-flex justify-content-between mb-3 text-muted">
                                 <span>Livraison</span>
@@ -196,16 +148,10 @@
 
                             <div class="d-flex justify-content-between align-items-center mb-4">
                                 <span class="fw-bold fs-5 text-dark">Total</span>
-<<<<<<< HEAD
-                                <span class="fw-bold fs-3 text-primary" id="cart-total-display">@Model.Orders.Sum(o => o.Total).ToString("N2") <small class="fs-6">MAD</small></span>
+                                <span class="fw-bold fs-3 text-primary" id="cart-total-display">@Model.Carts.Sum(o => o.Total).ToString("N2") <small class="fs-6">MAD</small></span>
                             </div>
 
-=======
-                                <span class="fw-bold fs-3 text-primary" id="cart-total-display">
-        @Model.Carts.Sum(o => o.Total).ToString("N2") <small class="fs-6">MAD</small>
-    </span>
-                            </div>
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
                             <button type="button" class="btn btn-success w-100 py-3 rounded-3 fw-bold shadow-sm transition-btn">
                                 Valider la commande <i class="bi bi-arrow-right ms-2"></i>
                             </button>
@@ -243,28 +189,25 @@
             background-color: #f8f9fa;
             color: var(--bs-primary);
         }
-<<<<<<< HEAD
-
     .container-fluid {
         min-height: 90vh;
     }
-=======
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
 </style>
 <script>
-    async function updateQuantity(orderId, change) {
+    async function updateQuantity(cartId, change) {
         // 1. Récupérer le token de sécurité généré par ASP.NET
         const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
 
         try {
             // 2. Appel au serveur (Fetch API)
-            const response = await fetch('/Cart?handler=UpdateQuantityAjax', {
+            const response = await fetch('/ShoppingCart?handler=UpdateQuantityAjax', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
                     'RequestVerificationToken': token
                 },
-                body: JSON.stringify({ id: orderId, change: change })
+                body: JSON.stringify({ id: cartId, change: change })
             });
 
             if (response.ok) {
@@ -273,18 +216,12 @@
                 if (data.success) {
                     // 3. Mise à jour visuelle immédiate
                     // Mise à jour de la quantité dans l'input
-                    document.getElementById(`qty-${orderId}`).value = data.newQty;
-<<<<<<< HEAD
+                    document.getElementById(`qty-${cartId}`).value = data.newQty;
 
                     // Mise à jour du total de la ligne
-                    document.getElementById(`total-${orderId}`).innerText = data.itemTotal;
+                    document.getElementById(`total-${cartId}`).innerText = data.itemTotal;
 
-=======
-                    
-                    // Mise à jour du total de la ligne
-                    document.getElementById(`total-${orderId}`).innerText = data.itemTotal;
-                    
->>>>>>> 0133324b3d0c8ca97210f442c98d9b216e6d8b19
+
                     // Mise à jour du grand total du panier (à droite)
                     // Note: on utilise innerHTML car le JSON renvoie "XXX MAD" 
                     // et on veut garder le petit style <small> si possible, 

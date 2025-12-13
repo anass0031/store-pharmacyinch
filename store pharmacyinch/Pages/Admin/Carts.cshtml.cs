@@ -27,7 +27,7 @@ namespace store_pharmacyinch.Pages.Admin
                     FROM Carts o
                     JOIN Users u ON o.UserId = u.Id
                     JOIN Products p ON o.ProductId = p.Id
-                    Cart BY o.CreatedAt DESC";
+                    CART BY o.CreatedAt DESC";
                 using (var cmd = new SqlCommand(sql, con))
                 using (var reader = cmd.ExecuteReader())
                 {

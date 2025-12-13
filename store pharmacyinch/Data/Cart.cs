@@ -1,4 +1,4 @@
-﻿namespace store_pharmacyinch.Data
+namespace store_pharmacyinch.Data
 {
     public class Cart
     {
